@@ -1,0 +1,324 @@
+[
+  {
+    "id": "1633",
+    "title": "Dice Combinations",
+    "sourceUrl": "https://cses.fi/problemset/task/1633/",
+    "timeLimit": "1.00 s",
+    "memoryLimit": "512 MB",
+    "summaryHtml": "<p>Your task is to count the number of ways to construct sum n by throwing a dice one or more times. Each throw produces an outcome between 1 and  6.</p><p>For example, if n=3, there are 4 ways:</p><ul>\n<li>1+1+1</li>\n<li>1+2</li>\n<li>2+1</li>\n<li>3</li>\n</ul>",
+    "statementHtml": "<p>Your task is to count the number of ways to construct sum n by throwing a dice one or more times. Each throw produces an outcome between 1 and  6.</p>\n<p>For example, if n=3, there are 4 ways:</p>\n<ul>\n<li>1+1+1</li>\n<li>1+2</li>\n<li>2+1</li>\n<li>3</li>\n</ul>\n<h1 id=\"input\">Input</h1>\n<p>The only input line has an integer n.</p>\n<h1 id=\"output\">Output</h1>\n<p>Print the number of ways modulo 10^9+7.</p>\n<h1 id=\"constraints\">Constraints</h1>\n<ul>\n<li>1 ≤ n ≤ 10^6</li>\n</ul>\n<h1 id=\"example\">Example</h1>\n<p>Input:</p>\n<pre>3\n</pre>\n<p>Output:</p>\n<pre>4\n</pre>",
+    "example": {
+      "input": "3",
+      "output": "4",
+      "note": ""
+    }
+  },
+  {
+    "id": "1634",
+    "title": "Minimizing Coins",
+    "sourceUrl": "https://cses.fi/problemset/task/1634/",
+    "timeLimit": "1.00 s",
+    "memoryLimit": "512 MB",
+    "summaryHtml": "<p>Consider a money system consisting of n coins. Each coin has a positive integer value. Your task is to produce a sum of money x using the available coins in such a way that the number of coins is minimal.</p><p>For example, if the coins are \\{1,5,7\\} and the desired sum is 11, an optimal solution is 5+5+1 which requires 3 coins.</p>",
+    "statementHtml": "<p>Consider a money system consisting of n coins. Each coin has a positive integer value. Your task is to produce a sum of money x using the available coins in such a way that the number of coins is minimal.</p>\n<p>For example, if the coins are \\{1,5,7\\} and the desired sum is 11, an optimal solution is 5+5+1 which requires 3 coins.</p>\n<h1 id=\"input\">Input</h1>\n<p>The first input line has two integers n and x: the number of coins and the desired sum of money.</p>\n<p>The second line has n distinct integers c_1,c_2,…,c_n: the value of each coin.</p>\n<h1 id=\"output\">Output</h1>\n<p>Print one integer: the minimum number of coins. If it is not possible to produce the desired sum, print -1.</p>\n<h1 id=\"constraints\">Constraints</h1>\n<ul>\n<li>1 ≤ n ≤ 100</li>\n<li>1 ≤ x ≤ 10^6</li>\n<li>1 ≤ c_i ≤ 10^6</li>\n</ul>\n<h1 id=\"example\">Example</h1>\n<p>Input:</p>\n<pre>3 11\n1 5 7\n</pre>\n<p>Output:</p>\n<pre>3\n</pre>",
+    "example": {
+      "input": "3 11\n1 5 7",
+      "output": "3",
+      "note": ""
+    }
+  },
+  {
+    "id": "1635",
+    "title": "Coin Combinations I",
+    "sourceUrl": "https://cses.fi/problemset/task/1635/",
+    "timeLimit": "1.00 s",
+    "memoryLimit": "512 MB",
+    "summaryHtml": "<p>Consider a money system consisting of n coins. Each coin has a positive integer value. Your task is to calculate the number of distinct ways you can produce a money sum x using the available coins.</p><p>For example, if the coins are \\{2,3,5\\} and the desired sum is 9, there are 8 ways:</p><ul>\n<li>2+2+5</li>\n<li>2+5+2</li>\n<li>5+2+2</li>\n<li>3+3+3</li>\n<li>2+2+2+3</li>\n<li>2+2+3+2</li>\n<li>2+3+2+2</li>\n<li>3+2+2+2</li>\n</ul>",
+    "statementHtml": "<p>Consider a money system consisting of n coins. Each coin has a positive integer value. Your task is to calculate the number of distinct ways you can produce a money sum x using the available coins.</p>\n<p>For example, if the coins are \\{2,3,5\\} and the desired sum is 9, there are 8 ways:</p>\n<ul>\n<li>2+2+5</li>\n<li>2+5+2</li>\n<li>5+2+2</li>\n<li>3+3+3</li>\n<li>2+2+2+3</li>\n<li>2+2+3+2</li>\n<li>2+3+2+2</li>\n<li>3+2+2+2</li>\n</ul>\n<h1 id=\"input\">Input</h1>\n<p>The first input line has two integers n and x: the number of coins and the desired sum of money.</p>\n<p>The second line has n distinct integers c_1,c_2,…,c_n: the value of each coin.</p>\n<h1 id=\"output\">Output</h1>\n<p>Print one integer: the number of ways modulo 10^9+7.</p>\n<h1 id=\"constraints\">Constraints</h1>\n<ul>\n<li>1 ≤ n ≤ 100</li>\n<li>1 ≤ x ≤ 10^6</li>\n<li>1 ≤ c_i ≤ 10^6</li>\n</ul>\n<h1 id=\"example\">Example</h1>\n<p>Input:</p>\n<pre>3 9\n2 3 5\n</pre>\n<p>Output:</p>\n<pre>8\n</pre>",
+    "example": {
+      "input": "3 9\n2 3 5",
+      "output": "8",
+      "note": ""
+    }
+  },
+  {
+    "id": "1636",
+    "title": "Coin Combinations II",
+    "sourceUrl": "https://cses.fi/problemset/task/1636/",
+    "timeLimit": "1.00 s",
+    "memoryLimit": "512 MB",
+    "summaryHtml": "<p>Consider a money system consisting of n coins. Each coin has a positive integer value. Your task is to calculate the number of distinct <em>ordered</em> ways you can produce a money sum x using the available coins.</p><p>For example, if the coins are \\{2,3,5\\} and the desired sum is 9, there are 3 ways:</p><ul>\n<li>2+2+5</li>\n<li>3+3+3</li>\n<li>2+2+2+3</li>\n</ul>",
+    "statementHtml": "<p>Consider a money system consisting of n coins. Each coin has a positive integer value. Your task is to calculate the number of distinct <em>ordered</em> ways you can produce a money sum x using the available coins.</p>\n<p>For example, if the coins are \\{2,3,5\\} and the desired sum is 9, there are 3 ways:</p>\n<ul>\n<li>2+2+5</li>\n<li>3+3+3</li>\n<li>2+2+2+3</li>\n</ul>\n<h1 id=\"input\">Input</h1>\n<p>The first input line has two integers n and x: the number of coins and the desired sum of money.</p>\n<p>The second line has n distinct integers c_1,c_2,…,c_n: the value of each coin.</p>\n<h1 id=\"output\">Output</h1>\n<p>Print one integer: the number of ways modulo 10^9+7.</p>\n<h1 id=\"constraints\">Constraints</h1>\n<ul>\n<li>1 ≤ n ≤ 100</li>\n<li>1 ≤ x ≤ 10^6</li>\n<li>1 ≤ c_i ≤ 10^6</li>\n</ul>\n<h1 id=\"example\">Example</h1>\n<p>Input:</p>\n<pre>3 9\n2 3 5\n</pre>\n<p>Output:</p>\n<pre>3\n</pre>",
+    "example": {
+      "input": "3 9\n2 3 5",
+      "output": "3",
+      "note": ""
+    }
+  },
+  {
+    "id": "1637",
+    "title": "Removing Digits",
+    "sourceUrl": "https://cses.fi/problemset/task/1637/",
+    "timeLimit": "1.00 s",
+    "memoryLimit": "512 MB",
+    "summaryHtml": "<p>You are given an integer n. On each step, you may subtract one of the digits from the number.</p><p>How many steps are required to make the number equal to 0?</p>",
+    "statementHtml": "<p>You are given an integer n. On each step, you may subtract one of the digits from the number.</p>\n<p>How many steps are required to make the number equal to 0?</p>\n<h1 id=\"input\">Input</h1>\n<p>The only input line has an integer n.</p>\n<h1 id=\"output\">Output</h1>\n<p>Print one integer: the minimum number of steps.</p>\n<h1 id=\"constraints\">Constraints</h1>\n<ul>\n<li>1 ≤ n ≤ 10^6</li>\n</ul>\n<h1 id=\"example\">Example</h1>\n<p>Input:</p>\n<pre>27\n</pre>\n<p>Output:</p>\n<pre>5\n</pre>\n<p>Explanation: An optimal solution is 27 \\rightarrow 20 \\rightarrow 18 \\rightarrow 10 \\rightarrow 9 \\rightarrow 0.</p>",
+    "example": {
+      "input": "27",
+      "output": "5",
+      "note": "Explanation: An optimal solution is 27 \\rightarrow 20 \\rightarrow 18 \\rightarrow 10 \\rightarrow 9 \\rightarrow 0."
+    }
+  },
+  {
+    "id": "1638",
+    "title": "Grid Paths I",
+    "sourceUrl": "https://cses.fi/problemset/task/1638/",
+    "timeLimit": "1.00 s",
+    "memoryLimit": "512 MB",
+    "summaryHtml": "<p>Consider an n × n grid whose squares may have traps. It is not allowed to move to a square with a trap.</p><p>Your task is to calculate the number of paths from the upper-left square to the lower-right square. You can only move right or down.</p>",
+    "statementHtml": "<p>Consider an n × n grid whose squares may have traps. It is not allowed to move to a square with a trap.</p>\n<p>Your task is to calculate the number of paths from the upper-left square to the lower-right square. You can only move right or down.</p>\n<h1 id=\"input\">Input</h1>\n<p>The first input line has an integer n: the size of the grid.</p>\n<p>After this, there are n lines that describe the grid. Each line has n characters: <code>.</code> denotes an empty cell, and <code>*</code> denotes a trap.</p>\n<h1 id=\"output\">Output</h1>\n<p>Print the number of paths modulo 10^9+7.</p>\n<h1 id=\"constraints\">Constraints</h1>\n<ul>\n<li>1 ≤ n ≤ 1000</li>\n</ul>\n<h1 id=\"example\">Example</h1>\n<p>Input:</p>\n<pre>4\n....\n.*..\n...*\n*...\n</pre>\n<p>Output:</p>\n<pre>3\n</pre>",
+    "example": {
+      "input": "4\n....\n.*..\n...*\n*...",
+      "output": "3",
+      "note": ""
+    }
+  },
+  {
+    "id": "1158",
+    "title": "Book Shop",
+    "sourceUrl": "https://cses.fi/problemset/task/1158/",
+    "timeLimit": "1.00 s",
+    "memoryLimit": "512 MB",
+    "summaryHtml": "<p>You are in a book shop which sells n different books. You know the price and number of pages of each book.</p><p>You have decided that the total price of your purchases will be at most x. What is the maximum number of pages you can buy? You can buy each book at most once.</p>",
+    "statementHtml": "<p>You are in a book shop which sells n different books. You know the price and number of pages of each book.</p>\n<p>You have decided that the total price of your purchases will be at most x. What is the maximum number of pages you can buy? You can buy each book at most once.</p>\n<h1 id=\"input\">Input</h1>\n<p>The first input line contains two integers n and x: the number of books and the maximum total price.</p>\n<p>The next line contains n integers h_1,h_2,…,h_n: the price of each book.</p>\n<p>The last line contains n integers s_1,s_2,…,s_n: the number of pages of each book.</p>\n<h1 id=\"output\">Output</h1>\n<p>Print one integer: the maximum number of pages.</p>\n<h1 id=\"constraints\">Constraints</h1>\n<ul>\n<li>1 ≤ n ≤ 1000</li>\n<li>1 ≤ x ≤ 10^5</li>\n<li>1 ≤ h_i, s_i ≤ 1000</li>\n</ul>\n<h1 id=\"example\">Example</h1>\n<p>Input:</p>\n<pre>4 10\n4 8 5 3\n5 12 8 1\n</pre>\n<p>Output:</p>\n<pre>13\n</pre>\n<p>Explanation: You can buy books 1 and 3. Their price is 4+5=9 and the number of pages is 5+8=13.</p>",
+    "example": {
+      "input": "4 10\n4 8 5 3\n5 12 8 1",
+      "output": "13",
+      "note": "Explanation: You can buy books 1 and 3. Their price is 4+5=9 and the number of pages is 5+8=13."
+    }
+  },
+  {
+    "id": "1746",
+    "title": "Array Description",
+    "sourceUrl": "https://cses.fi/problemset/task/1746/",
+    "timeLimit": "1.00 s",
+    "memoryLimit": "512 MB",
+    "summaryHtml": "<p>You know that an array has n integers between 1 and  m, and the absolute difference between two adjacent values is at most 1.</p><p>Given a description of the array where some values may be unknown, your task is to count the number of arrays that match the description.</p>",
+    "statementHtml": "<p>You know that an array has n integers between 1 and  m, and the absolute difference between two adjacent values is at most 1.</p>\n<p>Given a description of the array where some values may be unknown, your task is to count the number of arrays that match the description.</p>\n<h1 id=\"input\">Input</h1>\n<p>The first input line has two integers n and m: the array size and the upper bound for each value.</p>\n<p>The next line has n integers x_1,x_2,…,x_n: the contents of the array. Value 0 denotes an unknown value.</p>\n<h1 id=\"output\">Output</h1>\n<p>Print one integer: the number of arrays modulo 10^9+7.</p>\n<h1 id=\"constraints\">Constraints</h1>\n<ul>\n<li>1 ≤ n ≤ 10^5</li>\n<li>1 ≤ m ≤ 100</li>\n<li>0 ≤ x_i ≤ m</li>\n</ul>\n<h1 id=\"example\">Example</h1>\n<p>Input:</p>\n<pre>3 5\n2 0 2\n</pre>\n<p>Output:</p>\n<pre>3\n</pre>\n<p>Explanation: The arrays [2,1,2], [2,2,2] and [2,3,2] match the description.</p>",
+    "example": {
+      "input": "3 5\n2 0 2",
+      "output": "3",
+      "note": "Explanation: The arrays [2,1,2], [2,2,2] and [2,3,2] match the description."
+    }
+  },
+  {
+    "id": "2413",
+    "title": "Counting Towers",
+    "sourceUrl": "https://cses.fi/problemset/task/2413/",
+    "timeLimit": "1.00 s",
+    "memoryLimit": "512 MB",
+    "summaryHtml": "<p>Your task is to build a tower whose width is 2 and height is n. You have an unlimited supply of blocks whose width and height are integers.</p><p>For example, here are some possible solutions for n=6:\n</p><p></p>",
+    "statementHtml": "<p>Your task is to build a tower whose width is 2 and height is n. You have an unlimited supply of blocks whose width and height are integers.</p>\n<p>For example, here are some possible solutions for n=6:\n</p><center><img class=\"invertible\" src=\"/file/a2fc04205fb57157bd28c9a6041601fc284681929941470fdfb15fcd4a14b4f2\" width=\"300\" height=\"\" alt=\"\"></center>\nGiven n, how many different towers can you build? Mirrored and rotated towers are counted separately if they look different.<p></p>\n<h1 id=\"input\">Input</h1>\n<p>The first input line contains an integer t: the number of tests.</p>\n<p>After this, there are t lines, and each line contains an integer n: the height of the tower.</p>\n<h1 id=\"output\">Output</h1>\n<p>For each test, print the number of towers modulo 10^9+7.</p>\n<h1 id=\"constraints\">Constraints</h1>\n<ul>\n<li>1 ≤ t ≤ 100</li>\n<li>1 ≤ n ≤ 10^6</li>\n</ul>\n<h1 id=\"example\">Example</h1>\n<p>Input:</p>\n<pre>3\n2\n6\n1337\n</pre>\n<p>Output:</p>\n<pre>8\n2864\n640403945\n</pre>",
+    "example": {
+      "input": "3\n2\n6\n1337",
+      "output": "8\n2864\n640403945",
+      "note": ""
+    }
+  },
+  {
+    "id": "1639",
+    "title": "Edit Distance",
+    "sourceUrl": "https://cses.fi/problemset/task/1639/",
+    "timeLimit": "1.00 s",
+    "memoryLimit": "512 MB",
+    "summaryHtml": "<p>The <em>edit distance</em> between two strings is the minimum number of operations required to transform one string into the other.</p><p>The allowed operations are:</p><ul>\n<li>Add one character to the string.</li>\n<li>Remove one character from the string.</li>\n<li>Replace one character in the string.</li>\n</ul><p>For example, the edit distance between LOVE and MOVIE is 2, because you can first replace L with M, and then add I.</p><p>Your task is to calculate the edit distance between two strings.</p>",
+    "statementHtml": "<p>The <em>edit distance</em> between two strings is the minimum number of operations required to transform one string into the other.</p>\n<p>The allowed operations are:</p>\n<ul>\n<li>Add one character to the string.</li>\n<li>Remove one character from the string.</li>\n<li>Replace one character in the string.</li>\n</ul>\n<p>For example, the edit distance between LOVE and MOVIE is 2, because you can first replace L with M, and then add I.</p>\n<p>Your task is to calculate the edit distance between two strings.</p>\n<h1 id=\"input\">Input</h1>\n<p>The first input line has a string that contains n characters between A–Z.</p>\n<p>The second input line has a string that contains m characters between A–Z.</p>\n<h1 id=\"output\">Output</h1>\n<p>Print one integer: the edit distance between the strings.</p>\n<h1 id=\"constraints\">Constraints</h1>\n<ul>\n<li>1 ≤ n,m ≤ 5000</li>\n</ul>\n<h1 id=\"example\">Example</h1>\n<p>Input:</p>\n<pre>LOVE\nMOVIE\n</pre>\n<p>Output:</p>\n<pre>2\n</pre>",
+    "example": {
+      "input": "LOVE\nMOVIE",
+      "output": "2",
+      "note": ""
+    }
+  },
+  {
+    "id": "3403",
+    "title": "Longest Common Subsequence",
+    "sourceUrl": "https://cses.fi/problemset/task/3403/",
+    "timeLimit": "1.00 s",
+    "memoryLimit": "512 MB",
+    "summaryHtml": "<p>Given two arrays of integers, find their longest common subsequence.</p><p>A subsequence is a sequence of array elements from left to right that can contain gaps. A common subsequence is a subsequence that appears in both arrays.</p>",
+    "statementHtml": "<p>Given two arrays of integers, find their longest common subsequence.</p>\n<p>A subsequence is a sequence of array elements from left to right that can contain gaps. A common subsequence is a subsequence that appears in both arrays.</p>\n<h1 id=\"input\">Input</h1>\n<p>The first line has two integers n and m: the sizes of the arrays.</p>\n<p>The second line has n integers a_1,a_2,…,a_n: the contents of the first array.</p>\n<p>The third line has m integers b_1,b_2,…,b_m: the contents of the second array.</p>\n<h1 id=\"output\">Output</h1>\n<p>First print the length of the longest common subsequence.</p>\n<p>After that, print an example of such a sequence. If there are several solutions, you can print any of them.</p>\n<h1 id=\"constraints\">Constraints</h1>\n<ul>\n<li>1 ≤ n,m ≤ 1000</li>\n<li>1 ≤ a_i, b_i ≤ 10^9</li>\n</ul>\n<h1 id=\"example\">Example</h1>\n<p>Input:</p>\n<pre>8 6\n3 1 3 2 7 4 8 2\n6 5 1 2 3 4\n</pre>\n<p>Output:</p>\n<pre>3\n1 2 4\n</pre>",
+    "example": {
+      "input": "8 6\n3 1 3 2 7 4 8 2\n6 5 1 2 3 4",
+      "output": "3\n1 2 4",
+      "note": ""
+    }
+  },
+  {
+    "id": "1744",
+    "title": "Rectangle Cutting",
+    "sourceUrl": "https://cses.fi/problemset/task/1744/",
+    "timeLimit": "1.00 s",
+    "memoryLimit": "512 MB",
+    "summaryHtml": "<p>Given an a × b rectangle, your task is to cut it into squares. On each move you can select a rectangle and cut it into two rectangles in such a way that all side lengths remain integers. What is the minimum possible number of moves?</p>",
+    "statementHtml": "<p>Given an a × b rectangle, your task is to cut it into squares. On each move you can select a rectangle and cut it into two rectangles in such a way that all side lengths remain integers. What is the minimum possible number of moves?</p>\n<h1 id=\"input\">Input</h1>\n<p>The only input line has two integers a and b.</p>\n<h1 id=\"output\">Output</h1>\n<p>Print one integer: the minimum number of moves.</p>\n<h1 id=\"constraints\">Constraints</h1>\n<ul>\n<li>1 ≤ a,b ≤ 500</li>\n</ul>\n<h1 id=\"example\">Example</h1>\n<p>Input:</p>\n<pre>3 5\n</pre>\n<p>Output:</p>\n<pre>3\n</pre>",
+    "example": {
+      "input": "3 5",
+      "output": "3",
+      "note": ""
+    }
+  },
+  {
+    "id": "3359",
+    "title": "Minimal Grid Path",
+    "sourceUrl": "https://cses.fi/problemset/task/3359/",
+    "timeLimit": "1.00 s",
+    "memoryLimit": "512 MB",
+    "summaryHtml": "<p>You are given an n × n grid whose each square contains a letter.</p><p>You should move from the upper-left square to the lower-right square. You can only move right or down.</p><p>What is the lexicographically minimal string you can construct?</p>",
+    "statementHtml": "<p>You are given an n × n grid whose each square contains a letter.</p>\n<p>You should move from the upper-left square to the lower-right square. You can only move right or down.</p>\n<p>What is the lexicographically minimal string you can construct?</p>\n<h1 id=\"input\">Input</h1>\n<p>The first line has an integer n: the size of the grid.</p>\n<p>After this, there are n lines that describe the grid. Each line has n letters between <code>A</code> and <code>Z</code>.</p>\n<h1 id=\"output\">Output</h1>\n<p>Print the lexicographically minimal string.</p>\n<h1 id=\"constraints\">Constraints</h1>\n<ul>\n<li>1 ≤ n ≤ 3000</li>\n</ul>\n<h1 id=\"example\">Example</h1>\n<p>Input:</p>\n<pre>4\nAACA\nBABC\nABDA\nAACA\n</pre>\n<p>Output:</p>\n<pre>AAABACA\n</pre>",
+    "example": {
+      "input": "4\nAACA\nBABC\nABDA\nAACA",
+      "output": "AAABACA",
+      "note": ""
+    }
+  },
+  {
+    "id": "1745",
+    "title": "Money Sums",
+    "sourceUrl": "https://cses.fi/problemset/task/1745/",
+    "timeLimit": "1.00 s",
+    "memoryLimit": "512 MB",
+    "summaryHtml": "<p>You have n coins with certain values. Your task is to find all money sums you can create using these coins.</p>",
+    "statementHtml": "<p>You have n coins with certain values. Your task is to find all money sums you can create using these coins.</p>\n<h1 id=\"input\">Input</h1>\n<p>The first input line has an integer n: the number of coins.</p>\n<p>The next line has n integers x_1,x_2,…,x_n: the values of the coins.</p>\n<h1 id=\"output\">Output</h1>\n<p>First print an integer k: the number of distinct money sums. After this, print all possible sums in increasing order.</p>\n<h1 id=\"constraints\">Constraints</h1>\n<ul>\n<li>1 ≤ n ≤ 100</li>\n<li>1 ≤ x_i ≤ 1000</li>\n</ul>\n<h1 id=\"example\">Example</h1>\n<p>Input:</p>\n<pre>4\n4 2 5 2\n</pre>\n<p>Output:</p>\n<pre>9\n2 4 5 6 7 8 9 11 13\n</pre>",
+    "example": {
+      "input": "4\n4 2 5 2",
+      "output": "9\n2 4 5 6 7 8 9 11 13",
+      "note": ""
+    }
+  },
+  {
+    "id": "1097",
+    "title": "Removal Game",
+    "sourceUrl": "https://cses.fi/problemset/task/1097/",
+    "timeLimit": "1.00 s",
+    "memoryLimit": "512 MB",
+    "summaryHtml": "<p>There is a list of n numbers and two players who move alternately. On each move, a player removes either the first or last number from the list, and their score increases by that number. Both players try to maximize their scores.</p><p>What is the maximum possible score for the first player when both players play optimally?</p>",
+    "statementHtml": "<p>There is a list of n numbers and two players who move alternately. On each move, a player removes either the first or last number from the list, and their score increases by that number. Both players try to maximize their scores.</p>\n<p>What is the maximum possible score for the first player when both players play optimally?</p>\n<h1 id=\"input\">Input</h1>\n<p>The first input line contains an integer n: the size of the list.</p>\n<p>The next line has n integers x_1,x_2,…,x_n: the contents of the list.</p>\n<h1 id=\"output\">Output</h1>\n<p>Print the maximum possible score for the first player.</p>\n<h1 id=\"constraints\">Constraints</h1>\n<ul>\n<li>1 ≤ n ≤ 5000</li>\n<li>-10^9 ≤ x_i ≤ 10^9</li>\n</ul>\n<h1 id=\"example\">Example</h1>\n<p>Input:</p>\n<pre>4\n4 5 1 3\n</pre>\n<p>Output:</p>\n<pre>8\n</pre>",
+    "example": {
+      "input": "4\n4 5 1 3",
+      "output": "8",
+      "note": ""
+    }
+  },
+  {
+    "id": "1093",
+    "title": "Two Sets II",
+    "sourceUrl": "https://cses.fi/problemset/task/1093/",
+    "timeLimit": "1.00 s",
+    "memoryLimit": "512 MB",
+    "summaryHtml": "<p>Your task is to count the number of ways numbers 1,2,…,n can be divided into two sets of equal sum.</p><p>For example, if n=7, there are four solutions:</p><ul>\n<li>\\{1,3,4,6\\} and \\{2,5,7\\}</li>\n<li>\\{1,2,5,6\\} and \\{3,4,7\\}</li>\n<li>\\{1,2,4,7\\} and \\{3,5,6\\}</li>\n<li>\\{1,6,7\\} and \\{2,3,4,5\\}</li>\n</ul>",
+    "statementHtml": "<p>Your task is to count the number of ways numbers 1,2,…,n can be divided into two sets of equal sum.</p>\n<p>For example, if n=7, there are four solutions:</p>\n<ul>\n<li>\\{1,3,4,6\\} and \\{2,5,7\\}</li>\n<li>\\{1,2,5,6\\} and \\{3,4,7\\}</li>\n<li>\\{1,2,4,7\\} and \\{3,5,6\\}</li>\n<li>\\{1,6,7\\} and \\{2,3,4,5\\}</li>\n</ul>\n<h1 id=\"input\">Input</h1>\n<p>The only input line contains an integer n.</p>\n<h1 id=\"output\">Output</h1>\n<p>Print the answer modulo 10^9+7.</p>\n<h1 id=\"constraints\">Constraints</h1>\n<ul>\n<li>1 ≤ n ≤ 500</li>\n</ul>\n<h1 id=\"example\">Example</h1>\n<p>Input:</p>\n<pre>7\n</pre>\n<p>Output:</p>\n<pre>4\n</pre>",
+    "example": {
+      "input": "7",
+      "output": "4",
+      "note": ""
+    }
+  },
+  {
+    "id": "3314",
+    "title": "Mountain Range",
+    "sourceUrl": "https://cses.fi/problemset/task/3314/",
+    "timeLimit": "1.00 s",
+    "memoryLimit": "512 MB",
+    "summaryHtml": "<p>There are n mountains in a row, each with a specific height. You begin your hang gliding route from some mountain.</p><p>You can glide from mountain a to mountain b if mountain a is taller than mountain b and all mountains between a and b.</p><p>What is the maximum number of mountains you can visit on your route?</p>",
+    "statementHtml": "<p>There are n mountains in a row, each with a specific height. You begin your hang gliding route from some mountain.</p>\n<p>You can glide from mountain a to mountain b if mountain a is taller than mountain b and all mountains between a and b.</p>\n<p>What is the maximum number of mountains you can visit on your route?</p>\n<h1 id=\"input\">Input</h1>\n<p>The first line has an integer n: the number of mountains.</p>\n<p>The next line has n integers h_1, h_2,…, h_n: the heights of the mountains.</p>\n<h1 id=\"output\">Output:</h1>\n<p>Print one integer: the maximum number of mountains.</p>\n<h1 id=\"constraints\">Constraints</h1>\n<ul>\n<li>1≤ n ≤ 2 · 10^5</li>\n<li>1≤ h_i ≤ 10^9</li>\n</ul>\n<h1 id=\"example\">Example</h1>\n<p>Input:</p>\n<pre>10\n20 15 17 35 25 40 12 19 13 12\n</pre>\n<p>Output:</p>\n<pre>5\n</pre>",
+    "example": {
+      "input": "10\n20 15 17 35 25 40 12 19 13 12",
+      "output": "5",
+      "note": ""
+    }
+  },
+  {
+    "id": "1145",
+    "title": "Increasing Subsequence",
+    "sourceUrl": "https://cses.fi/problemset/task/1145/",
+    "timeLimit": "1.00 s",
+    "memoryLimit": "512 MB",
+    "summaryHtml": "<p>You are given an array containing n integers. Your task is to determine the longest increasing subsequence in the array, i.e., the longest subsequence where every element is larger than the previous one.</p><p>A subsequence is a sequence that can be derived from the array by deleting some elements without changing the order of the remaining elements.</p>",
+    "statementHtml": "<p>You are given an array containing n integers. Your task is to determine the longest increasing subsequence in the array, i.e., the longest subsequence where every element is larger than the previous one.</p>\n<p>A subsequence is a sequence that can be derived from the array by deleting some elements without changing the order of the remaining elements.</p>\n<h1 id=\"input\">Input</h1>\n<p>The first line contains an integer n: the size of the array.</p>\n<p>After this there are n integers x_1,x_2,…,x_n: the contents of the array.</p>\n<h1 id=\"output\">Output</h1>\n<p>Print the length of the longest increasing subsequence.</p>\n<h1 id=\"constraints\">Constraints</h1>\n<ul>\n<li>1 ≤ n ≤ 2 · 10^5</li>\n<li>1 ≤ x_i ≤ 10^9</li>\n</ul>\n<h1 id=\"example\">Example</h1>\n<p>Input:</p>\n<pre>8\n7 3 5 3 6 2 9 8\n</pre>\n<p>Output:</p>\n<pre>4\n</pre>",
+    "example": {
+      "input": "8\n7 3 5 3 6 2 9 8",
+      "output": "4",
+      "note": ""
+    }
+  },
+  {
+    "id": "1140",
+    "title": "Projects",
+    "sourceUrl": "https://cses.fi/problemset/task/1140/",
+    "timeLimit": "1.00 s",
+    "memoryLimit": "512 MB",
+    "summaryHtml": "<p>There are n projects you can attend. For each project, you know its starting and ending days and the amount of money you would get as reward. You can only attend one project during a day.</p><p>What is the maximum amount of money you can earn?</p>",
+    "statementHtml": "<p>There are n projects you can attend. For each project, you know its starting and ending days and the amount of money you would get as reward. You can only attend one project during a day.</p>\n<p>What is the maximum amount of money you can earn?</p>\n<h1 id=\"input\">Input</h1>\n<p>The first input line contains an integer n: the number of projects.</p>\n<p>After this, there are n lines. Each such line has three integers a_i, b_i, and p_i: the starting day, the ending day, and the reward.</p>\n<h1 id=\"output\">Output</h1>\n<p>Print one integer: the maximum amount of money you can earn.</p>\n<h1 id=\"constraints\">Constraints</h1>\n<ul>\n<li>1 ≤ n ≤ 2 · 10^5</li>\n<li>1 ≤ a_i ≤ b_i ≤ 10^9</li>\n<li>1 ≤ p_i ≤ 10^9</li>\n</ul>\n<h1 id=\"example\">Example</h1>\n<p>Input:</p>\n<pre>4\n2 4 4\n3 6 6\n6 8 2\n5 7 3\n</pre>\n<p>Output:</p>\n<pre>7\n</pre>",
+    "example": {
+      "input": "4\n2 4 4\n3 6 6\n6 8 2\n5 7 3",
+      "output": "7",
+      "note": ""
+    }
+  },
+  {
+    "id": "1653",
+    "title": "Elevator Rides",
+    "sourceUrl": "https://cses.fi/problemset/task/1653/",
+    "timeLimit": "1.00 s",
+    "memoryLimit": "512 MB",
+    "summaryHtml": "<p>There are n people who want to get to the top of a building which has only one elevator. You know the weight of each person and the maximum allowed weight in the elevator. What is the minimum number of elevator rides?</p>",
+    "statementHtml": "<p>There are n people who want to get to the top of a building which has only one elevator. You know the weight of each person and the maximum allowed weight in the elevator. What is the minimum number of elevator rides?</p>\n<h1 id=\"input\">Input</h1>\n<p>The first input line has two integers n and x: the number of people and the maximum allowed weight in the elevator.</p>\n<p>The second line has n integers w_1,w_2,…,w_n: the weight of each person.</p>\n<h1 id=\"output\">Output</h1>\n<p>Print one integer: the minimum number of rides.</p>\n<h1 id=\"constraints\">Constraints</h1>\n<ul>\n<li>1 ≤ n ≤ 20</li>\n<li>1 ≤ x ≤ 10^9</li>\n<li>1 ≤ w_i ≤ x</li>\n</ul>\n<h1 id=\"example\">Example</h1>\n<p>Input:</p>\n<pre>4 10\n4 8 6 1\n</pre>\n<p>Output:</p>\n<pre>2\n</pre>",
+    "example": {
+      "input": "4 10\n4 8 6 1",
+      "output": "2",
+      "note": ""
+    }
+  },
+  {
+    "id": "2181",
+    "title": "Counting Tilings",
+    "sourceUrl": "https://cses.fi/problemset/task/2181/",
+    "timeLimit": "1.00 s",
+    "memoryLimit": "512 MB",
+    "summaryHtml": "<p>Your task is to count the number of ways you can fill an n × m grid using 1 × 2 and 2 × 1 tiles.</p>",
+    "statementHtml": "<p>Your task is to count the number of ways you can fill an n × m grid using 1 × 2 and 2 × 1 tiles.</p>\n<h1 id=\"input\">Input</h1>\n<p>The only input line has two integers n and m.</p>\n<h1 id=\"output\">Output</h1>\n<p>Print one integer: the number of ways modulo 10^9+7.</p>\n<h1 id=\"constraints\">Constraints</h1>\n<ul>\n<li>1 ≤ n ≤ 10</li>\n<li>1 ≤ m ≤ 1000</li>\n</ul>\n<h1 id=\"example\">Example</h1>\n<p>Input:</p>\n<pre>4 7\n</pre>\n<p>Output:</p>\n<pre>781\n</pre>",
+    "example": {
+      "input": "4 7",
+      "output": "781",
+      "note": ""
+    }
+  },
+  {
+    "id": "2220",
+    "title": "Counting Numbers",
+    "sourceUrl": "https://cses.fi/problemset/task/2220/",
+    "timeLimit": "1.00 s",
+    "memoryLimit": "512 MB",
+    "summaryHtml": "<p>Your task is to count the number of integers between a and b where no two adjacent digits are the same.</p>",
+    "statementHtml": "<p>Your task is to count the number of integers between a and b where no two adjacent digits are the same.</p>\n<h1 id=\"input\">Input</h1>\n<p>The only input line has two integers a and b.</p>\n<h1 id=\"output\">Output</h1>\n<p>Print one integer: the answer to the problem.</p>\n<h1 id=\"constraints\">Constraints</h1>\n<ul>\n<li>0 ≤ a ≤ b ≤ 10^{18}</li>\n</ul>\n<h1 id=\"example\">Example</h1>\n<p>Input:</p>\n<pre>123 321\n</pre>\n<p>Output:</p>\n<pre>171\n</pre>",
+    "example": {
+      "input": "123 321",
+      "output": "171",
+      "note": ""
+    }
+  },
+  {
+    "id": "1748",
+    "title": "Increasing Subsequence II",
+    "sourceUrl": "https://cses.fi/problemset/task/1748/",
+    "timeLimit": "1.00 s",
+    "memoryLimit": "512 MB",
+    "summaryHtml": "<p>Given an array of n integers, your task is to calculate the number of increasing subsequences it contains. If two subsequences have the same values but in different positions in the array, they are counted separately.</p>",
+    "statementHtml": "<p>Given an array of n integers, your task is to calculate the number of increasing subsequences it contains. If two subsequences have the same values but in different positions in the array, they are counted separately.</p>\n<h1 id=\"input\">Input</h1>\n<p>The first input line has an integer n: the size of the array.</p>\n<p>The second line has n integers x_1,x_2,…,x_n: the contents of the array.</p>\n<h1 id=\"output\">Output</h1>\n<p>Print one integer: the number of increasing subsequences modulo 10^9+7.</p>\n<h1 id=\"constraints\">Constraints</h1>\n<ul>\n<li>1 ≤ n ≤ 2 · 10^5</li>\n<li>1 ≤ x_i ≤ 10^9</li>\n</ul>\n<h1 id=\"example\">Example</h1>\n<p>Input:</p>\n<pre>3\n2 1 3\n</pre>\n<p>Output:</p>\n<pre>5\n</pre>\n<p>Explanation: The increasing subsequences are [2], [1], [3], [2,3] and [1,3].</p>",
+    "example": {
+      "input": "3\n2 1 3",
+      "output": "5",
+      "note": "Explanation: The increasing subsequences are [2], [1], [3], [2,3] and [1,3]."
+    }
+  }
+]
